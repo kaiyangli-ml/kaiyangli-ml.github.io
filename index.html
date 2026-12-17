@@ -165,7 +165,7 @@
     <p>
       My work includes Uni-LoRA (NeurIPS 2025 Spotlight), now integrated into
       <a href="https://huggingface.co/docs/peft/main/en/package_reference/unilora">Hugging Face PEFT</a>,
-      and the Mizar family of compact audio-language models, developed during my research internship at NEC Laboratories America.
+      ReForge (ICLR 2027) for refining merged models, and the Mizar family of compact audio-language models, developed during my research internship at NEC Laboratories America.
     </p>
     <p>
       Before UConn, I worked as an Applied Scientist at Tencent Music Entertainment Group.
@@ -175,8 +175,8 @@
   <section id="news">
     <h2>News</h2>
     <ul class="news">
+      <li><span class="date">Dec 2026</span><span><a href="https://arxiv.org/abs/2605.12843">ReForge</a> accepted to <strong>ICLR 2027</strong>.</span></li>
       <li><span class="date">Sep 2026</span><span><a href="https://arxiv.org/abs/2609.28344">Mizar</a> and <a href="https://arxiv.org/abs/2609.28778">RT-OPD</a> submitted to ICASSP 2027; models released in the <a href="https://huggingface.co/collections/KaiyangLi/mizar-audio-language-model-family-6aa96a97630d4868ab979b4d">Mizar collection</a> on Hugging Face.</span></li>
-      <li><span class="date">Sep 2026</span><span><a href="https://arxiv.org/abs/2605.12843">ReForge</a> submitted to ICLR 2027.</span></li>
       <li><span class="date">Summer 2026</span><span>Research intern at <a href="https://www.nec-labs.com/">NEC Laboratories America</a> (Optical Networking &amp; Sensing), building the Mizar family of compact audio-language models.</span></li>
       <li><span class="date">2026</span><span>Received the Marion and Frederick Buckman Engineering Fellowship, UConn School of Computing.</span></li>
       <li><span class="date">2025</span><span><a href="https://arxiv.org/abs/2506.00799">Uni-LoRA</a> accepted to NeurIPS 2025 as a <strong>Spotlight</strong>. Received the NeurIPS 2025 Scholar Award.</span></li>
@@ -205,6 +205,16 @@
     </div>
 
     <div class="pub">
+      <div class="pub-title">ReForge: Refining Merged Models with Anchor-Regularized Regression</div>
+      <div class="pub-authors"><span class="me">Kaiyang Li</span>, Shaobo Han, Qing Su, Shihao Ji</div>
+      <div class="pub-venue"><em>ICLR 2027</em></div>
+      <div class="pub-links">
+        <a href="https://arxiv.org/abs/2605.12843">Paper</a>
+      </div>
+      <div class="pub-note">Training-free refinement through closed-form, anchor-regularized updates and validation-guided hyperparameter search, evaluated on vision and Llama-based expert merging. In the data-assisted eight-task ViT-L/14 setting, one merged model reaches 95.1% average accuracy, close to the eight individual experts' 95.8%.</div>
+    </div>
+
+    <div class="pub">
       <div class="pub-title">Large-scale Model Merging via Recovery-aware Task Weighting</div>
       <div class="pub-authors"><span class="me">Kaiyang Li</span>, Shaobo Han, Boming Chen, Martin Renqiang Min, Shihao Ji</div>
       <div class="pub-venue">Submitted to <em>CVPR 2027</em></div>
@@ -222,16 +232,6 @@
         <a href="https://arxiv.org/abs/2611.33308">Paper</a>
       </div>
       <div class="pub-note">When experts are merged in groups, randomly reassigning group partners at every layer beats keeping the same partners or grouping similar experts. Balanced Random Regrouping outperforms reusing one grouping across layers in all 24 CLIP settings by 1.0&ndash;6.8 points, with a first-order analysis explaining why per-layer feature shifts add up less when partners change.</div>
-    </div>
-
-    <div class="pub">
-      <div class="pub-title">ReForge: Refining Merged Models with Anchor-Regularized Regression</div>
-      <div class="pub-authors"><span class="me">Kaiyang Li</span>, Shaobo Han, Qing Su, Shihao Ji</div>
-      <div class="pub-venue">Submitted to <em>ICLR 2027</em></div>
-      <div class="pub-links">
-        <a href="https://arxiv.org/abs/2605.12843">Paper</a>
-      </div>
-      <div class="pub-note">Training-free refinement through closed-form, anchor-regularized updates and validation-guided hyperparameter search, evaluated on vision and Llama-based expert merging. In the data-assisted eight-task ViT-L/14 setting, one merged model reaches 95.1% average accuracy, close to the eight individual experts' 95.8%.</div>
     </div>
 
     <div class="pub">
@@ -325,7 +325,7 @@
     <p>Hiking, reading, and <a href="https://app.notion.com/p/2a69742e568480399db2d4a25481b3a4">Chinese food</a>.</p>
   </section>
 
-  <footer>Last updated November 2026</footer>
+  <footer>Last updated December 2026</footer>
 </main>
 </body>
 </html>
